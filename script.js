@@ -1,0 +1,1 @@
+console.log("Economics Solutions cargado correctamente");
